@@ -1,0 +1,5 @@
+student_json = [
+{"name": "Alice", "age": 20, "grade": "A"},
+{"name": "Bob", "age": 21, "grade": "B"},
+{"name": "Charlie", "age": 22, "grade": "C"}
+]
